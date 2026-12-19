@@ -1,0 +1,151 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --accent-primary: #166534;
+    --accent-secondary: #15803D;
+    --accent-tertiary: #D63A49;
+    --accent-ink: #FFFFFF;
+    --accent-soft: rgba(22, 101, 52, 0.1);
+    --accent-border: rgba(22, 101, 52, 0.3);
+  }
+
+  [data-agent-theme='chanhoi'] {
+    --accent-primary: #166534;
+    --accent-secondary: #15803D;
+    --accent-tertiary: #D63A49;
+    --accent-ink: #FFFFFF;
+    --accent-soft: rgba(22, 101, 52, 0.1);
+    --accent-border: rgba(22, 101, 52, 0.3);
+  }
+
+  [data-agent-theme='coral'] {
+    --accent-primary: #D63A49;
+    --accent-secondary: #B91C2C;
+    --accent-tertiary: #1F7A4C;
+    --accent-ink: #FFFFFF;
+    --accent-soft: rgba(214, 58, 73, 0.1);
+    --accent-border: rgba(214, 58, 73, 0.32);
+  }
+
+  [data-agent-theme='sage'] {
+    --accent-primary: #0F766E;
+    --accent-secondary: #115E59;
+    --accent-tertiary: #D63A49;
+    --accent-ink: #FFFFFF;
+    --accent-soft: rgba(15, 118, 110, 0.1);
+    --accent-border: rgba(15, 118, 110, 0.32);
+  }
+
+  [data-agent-theme='amber'] {
+    --accent-primary: #B45309;
+    --accent-secondary: #92400E;
+    --accent-tertiary: #D63A49;
+    --accent-ink: #FFFFFF;
+    --accent-soft: rgba(180, 83, 9, 0.1);
+    --accent-border: rgba(180, 83, 9, 0.32);
+  }
+
+  html {
+    scroll-behavior: smooth;
+    background-color: #F5F4F0;
+    color: #0F172A;
+    font-family:'Be Vietnam Pro', Inter, sans-serif;
+  }
+
+  body {
+    overflow-x: hidden;
+    min-height: 100vh;
+  }
+
+  h1,
+  h2,
+  h3 {
+    text-wrap: balance;
+  }
+}
+
+/* Clean light scrollbar */
+::-webkit-scrollbar {
+  width: 7px;
+  height: 7px;
+}
+
+::-webkit-scrollbar-track {
+  background: #ECEAE4;
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgba(15, 23, 42, 0.22);
+  border-radius: 9999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--accent-primary);
+}
+
+/* Crisp airy frosted light glass surface */
+.glass-panel {
+  background-color: rgba(255, 255, 255, 0.86);
+  backdrop-filter: blur(18px);
+  -webkit-backdrop-filter: blur(18px);
+  border: 1px solid rgba(15, 23, 42, 0.09);
+  box-shadow: 0 14px 36px rgba(15, 23, 42, 0.08);
+}
+
+.glass-pill {
+  background-color: rgba(255, 255, 255, 0.78);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  border: 1px solid rgba(15, 23, 42, 0.1);
+}
+
+/* Smooth exponential audio level animation */
+@keyframes eqLevel {
+  0%, 100% {
+    transform: scaleY(0.28);
+  }
+  50% {
+    transform: scaleY(1);
+  }
+}
+
+.eq-bar {
+  transform-origin: bottom;
+  animation: eqLevel 0.9s cubic-bezier(0.16, 1, 0.3, 1) infinite;
+}
+
+/* Clean Light Range Input for Volume Slider */
+input[type='range'].val-slider {
+  -webkit-appearance: none;
+  appearance: none;
+  background: rgba(15, 23, 42, 0.16);
+  height: 4px;
+  border-radius: 9999px;
+  outline: none;
+}
+
+input[type='range'].val-slider::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+  background: var(--accent-primary);
+  cursor: pointer;
+  transition: transform 0.15s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+input[type='range'].val-slider::-webkit-slider-thumb:hover {
+  transform: scale(1.18);
+}
+
+/* Hide default cursor on pointer-fine devices when custom cursor is active */
+@media (pointer: fine) {
+  body.custom-cursor-active,
+  body.custom-cursor-active * {
+    cursor: none!important;
+  }
+}
