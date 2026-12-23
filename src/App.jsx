@@ -10,6 +10,7 @@ import HeroProfileCard from'./components/HeroProfileCard';
 import NavigationTabs from'./components/NavigationTabs';
 import BlogSection from'./components/BlogSection';
 import LoadoutSection from'./components/LoadoutSection';
+import PcSpecsSection from'./components/PcSpecsSection';
 import GallerySection from'./components/GallerySection';
 import MusicPlayer from'./components/MusicPlayer';
 import ToastNotification from'./components/ToastNotification';
@@ -199,6 +200,7 @@ export default function App() {
             >
               {activeTab ==='blog' && <BlogSection onCopy={handleCopy} />}
               {activeTab ==='loadout' && <LoadoutSection onCopy={handleCopy} />}
+              {activeTab ==='pc' && <PcSpecsSection onCopy={handleCopy} />}
               {activeTab ==='gallery' && <GallerySection />}
             </motion.div>
           </AnimatePresence>

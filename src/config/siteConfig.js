@@ -390,7 +390,7 @@ export const siteConfig = {
       { category:'Keyboard', name:'Wooting 60HE+ Custom', note:'Rapid Trigger nhạy cực đã' },
       { category:'Mousepad', name:'Artisan Zero Soft', note:'Bề mặt êm tay, kiểm soát tâm chuẩn' },
       { category:'Headset', name:'HyperX Cloud III Wireless', note:'Đeo stream lâu không đau tai' },
-      { category:'Monitor', name:'240Hz Gaming Monitor', note:'Mượt từng khung hình giao tranh' },
+      { category:'Monitor', name:'LG UltraGear G4 27G440A-B (240Hz)', note:'27 inch IPS 1ms + Màn phụ Dahua 24 inch 144Hz' },
     ],
     topAgents: [
       {
@@ -503,4 +503,71 @@ export const siteConfig = {
       weapon:'5-Stack Competitive',
     },
   ],
+
+  // 12. TAB CẤU HÌNH PC (ĐỒNG BỘ TỪ THONGTIN.JPG)
+  pcSpecs: {
+    summary: 'Intel Core i5-14600KF • PNY RTX 5060 8GB • Dual Monitor 240Hz / 144Hz',
+    core: [
+      {
+        category: 'CPU',
+        name: 'Intel Core i5-14600KF',
+        detail: 'Up to 5.3GHz • 14 Nhân 20 Luồng • 24MB Cache • 125W',
+        icon: 'cpu',
+      },
+      {
+        category: 'VGA / GPU',
+        name: 'PNY RTX 5060 8GB ARGB EPIC-X RGB OC',
+        detail: 'Triple Fan • Bản ép xung OC • Chơi Valorant & Stream mượt mà',
+        icon: 'gpu',
+      },
+      {
+        category: 'Mainboard',
+        name: 'MSI B760M Gaming Plus Wifi DDR4',
+        detail: 'Tích hợp sẵn Wifi + Bluetooth',
+        icon: 'board',
+      },
+      {
+        category: 'RAM',
+        name: 'Adata XPG D50 RGB 16GB (1×16GB)',
+        detail: 'DDR4 • Bus 3200MHz',
+        icon: 'ram',
+      },
+      {
+        category: 'SSD',
+        name: 'Micron 512GB M.2 2280 NVMe',
+        detail: 'PCIe Gen3x4 (MTFDHBL512TDQ)',
+        icon: 'ssd',
+      },
+      {
+        category: 'Tản nhiệt nước',
+        name: 'Antec OMNI 360 MATRIX ARGB',
+        detail: 'AIO 360mm • Màu đen',
+        icon: 'cooler',
+      },
+      {
+        category: 'Nguồn (PSU)',
+        name: 'Antec G750 Plus Gold — 750W',
+        detail: 'Chuẩn 80 Plus Gold • Semi-Modular',
+        icon: 'psu',
+      },
+      {
+        category: 'Vỏ máy (Case)',
+        name: 'Antec C2M ARGB (Black)',
+        detail: 'Hỗ trợ mATX / ITX • Kèm sẵn 3 Fan ARGB',
+        icon: 'case',
+      },
+    ],
+    monitors: [
+      {
+        role: 'Màn hình chính',
+        name: 'LG UltraGear G4 27G440A-B',
+        specs: '27 inch • IPS • Full HD • 240Hz • 1ms',
+      },
+      {
+        role: 'Màn hình phụ',
+        name: 'Dahua Gaming LM24-B221',
+        specs: '24 inch • IPS • Full HD • 144Hz • 5ms',
+      },
+    ],
+  },
 };
