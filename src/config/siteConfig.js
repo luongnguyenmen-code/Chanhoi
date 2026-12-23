@@ -43,14 +43,14 @@ export const siteConfig = {
     location:'Vietnam (SEA)',
     views:'18.9K',
     bioQuote:
-      'ChanhOi hiện tại làm Stream (2006) • Chanh không nhận Donate. Link server Discord Cộng Đồng Valorant ở ngay bên dưới ạa.',
+      'ChanhOi hiện tại làm Stream (2006) • Link server Discord Cộng Đồng Valorant ở ngay bên dưới ạa.',
     greetingNote: [
       'Hello, lại là ChanhOi đây!',
       'Cảm ơn mọi người rất nhiều vì đã luôn ủng hộ ChanhOi nhaaa',
       'Sự yêu thương của mọi người chính là động lực để ChanhOi tiếp tục cố gắng! Yêu mọi người rất nhiều!',
     ],
     typewriterLines: [
-      'Valorant Streamer (2006) | Chanh không nhận Donate',
+      'Valorant Streamer (2006) ',
       'ChanhOi Main • Wingman đặt Spike còn ChanhOi gánh mood cho cả phòng',
       'Làm Việc Tự Do • Giao lưu cùng Cộng Đồng ValoRant mỗi tối',
       'Cảm ơn mọi người đã luôn đồng hành & ủng hộ ChanhOi nhaaa',
@@ -81,13 +81,6 @@ export const siteConfig = {
       tooltip:'Bùi Trần Khánh Linh (ChanhOi) — Sinh năm 2006',
       icon:'sparkles',
       color:'#D63A49',
-    },
-    {
-      id:'nodonate',
-      label:'Không Nhận Donate',
-      tooltip:'Chanh không nhận Donate — Chỉ cần mọi người xem stream & ủng hộ vui vẻ là đủ rồi ạa!',
-      icon:'heart',
-      color:'#15803D',
     },
     {
       id:'agent',
